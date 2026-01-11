@@ -111,6 +111,7 @@ solver_test_EXTERNAL_OBJECTS =
 solver_test: CMakeFiles/solver_test.dir/src/solver_test.cpp.o
 solver_test: CMakeFiles/solver_test.dir/src/solver.cpp.o
 solver_test: CMakeFiles/solver_test.dir/build.make
+solver_test: /opt/homebrew/opt/libomp/lib/libomp.dylib
 solver_test: CMakeFiles/solver_test.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/nathan/Desktop/ShockTube/backend/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable solver_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/solver_test.dir/link.txt --verbose=$(VERBOSE)
